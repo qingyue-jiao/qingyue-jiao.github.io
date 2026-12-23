@@ -16,7 +16,7 @@ My research at the **University of Notre Dame**, advised by **[Prof. Yiyu Shi](h
 
 **My contribution.** Built a **benchmark-construction pipeline** with checks for answerability, visual dependence, and textual shortcuts; expanded coverage to 1,200 questions across eight scenarios and 12 categories.
 
-**Result.** Evaluated **13 memory methods across four VLM backbones**, identifying visual-detail loss, stale retrieval, and state-tracking failures as bottlenecks.
+**Result.** Evaluated **13 memory methods across four VLM backbones**, identifying visual-detail loss, stale retrieval, and state-tracking failures as bottlenecks. Accepted at ICLR 2027.
 
 <p class="resource-links"><a href="https://arxiv.org/abs/2605.15128">Paper ↗</a><a href="https://minghokwok.github.io/MemEye/">Project &amp; examples ↗</a><a href="https://github.com/MinghoKwok/MemEye">Code ↗</a><a href="https://huggingface.co/datasets/MemEyeBench/MemEye">Dataset ↗</a></p>
 
