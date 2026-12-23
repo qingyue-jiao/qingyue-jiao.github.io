@@ -17,7 +17,7 @@ I am a Ph.D. candidate specializing in **memory architectures, memory evaluation
 **University of Notre Dame** · Sep 2024–present  
 Ph.D. Candidate, advised by [Prof. Yiyu Shi](https://cse.nd.edu/faculty/yiyu-shi/)
 
-- **MemEye:** visual-centric evaluation of multimodal agent memory.
+- **MemEye:** visual-centric evaluation of multimodal agent memory. Accepted at **ICLR 2027**.
 - **HM-RRG:** hierarchical memory for generation from long clinical contexts.
 - **Agent Last Doubt:** risk-aware tool use and agent decision-making.
 - **Seeing, Maintaining, and Learning:** multimodal agent memory survey.
